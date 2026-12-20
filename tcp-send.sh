@@ -2,6 +2,11 @@
 
 clear
 
+#made by hamBuilder on github
+#to save this as a command run:
+#chmod +x "TCP-SEND location"
+#sudo ln -s "TCP-SEND location" /usr/local/bin/tcp-send
+
 RESET=$'\033[0m'
 BOLD=$'\033[1m'
 DIM=$'\033[2m'
