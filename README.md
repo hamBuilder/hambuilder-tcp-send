@@ -13,9 +13,9 @@ A way to message or send without wifi or a phone-number
    Do not use this tool to spam, flood, probe, or disrupt
    any system, service, or network.
 
-3. Unencrypted Plain-Text Transmission
-   Messages are sent over raw TCP without encryption. Do not
-   transmit passwords, personal data, or sensitive info.
+3. AES-256 Encrypted Transmission
+   Messages are encrypted with AES-256-CBC using your shared
+   room password. Keep your password private.
 
 4. Local Firewall & Port Changes
    This script opens TCP port 9000 on your local machine
@@ -23,7 +23,7 @@ A way to message or send without wifi or a phone-number
 
 5. Author Not Responsible (Zero Liability)
    The author/creator did not invent TCP.
-   The author/creator of this script is NOT responsible for
+   The author/creator of this script is NOT responsible or
    liable for anything resulting from your use or misuse of
    this software—including damages, data loss, network
    blocks, firewall changes, or legal consequences.
