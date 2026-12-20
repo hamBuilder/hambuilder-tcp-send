@@ -43,4 +43,4 @@ sudo ln -s "TCP-SEND location" /usr/local/bin/tcp-send
 
 to use follow these instructions:
   make sure that 9000 is not blocked on firewall
-  you and your fiend entered the same room password
+  you and the recipient entered the same room password
