@@ -1,5 +1,6 @@
 # hambuilder-tcp-send
 A way to message or send without wifi or a phone-number
+that runs on ip adresses
 
 ============================================================
                TCP-SEND - TERMS & CONDITIONS                
@@ -34,3 +35,12 @@ A way to message or send without wifi or a phone-number
    actions.
 
 ------------------------------------------------------------
+
+made by hamBuilder on github
+to save this as a command run:
+chmod +x "TCP-SEND location"
+sudo ln -s "TCP-SEND location" /usr/local/bin/tcp-send
+
+to use follow these instructions:
+  make sure that 9000 is not blocked on firewall
+  you and your fiend entered the same room password
