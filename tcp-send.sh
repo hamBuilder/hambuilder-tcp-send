@@ -294,6 +294,7 @@ DASHBOARD=$(
     echo "To exit press Ctrl+C."
     echo "If the message is not received ask the receiver:"
     echo "     to check port 9000 on their firewall."
+    echo "     you and the recipiant entered the same room password"
     echo ""
 )
 
